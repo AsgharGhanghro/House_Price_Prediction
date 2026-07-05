@@ -1,0 +1,20 @@
+{
+  "features": [
+    "area_type",
+    "location",
+    "total_sqft",
+    "bath",
+    "balcony",
+    "bhk"
+  ],
+  "categorical_features": [
+    "area_type",
+    "location"
+  ],
+  "target": "price_lakhs",
+  "model_type": "RandomForestRegressor",
+  "performance": {
+    "r2_score": 0.14942117289675383,
+    "mean_absolute_error": 0.11523479869587802
+  }
+}

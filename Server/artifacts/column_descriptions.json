@@ -1,0 +1,14 @@
+{
+    "area_type": "Type of area (Super built-up, Plot, Built-up, Carpet)",
+    "availability": "Possession status and date",
+    "location": "Geographical location in Sindh",
+    "size": "Number of bedrooms/BHK",
+    "society": "Housing society name",
+    "total_sqft": "Total square footage",
+    "bath": "Number of bathrooms",
+    "balcony": "Number of balconies",
+    "price": "Price in lakhs (target variable)",
+    "total_sqft_clean": "Cleaned square footage (numerical)",
+    "bhk": "Number of bedrooms (extracted from size)",
+    "price_per_sqft": "Price per square foot"
+}
